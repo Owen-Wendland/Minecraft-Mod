@@ -1,0 +1,18 @@
+--------------------------------------------------------------------------------
+
+Command-Line:
+ - C:\Users\Owner\.gradle\jdks\eclipse_adoptium-21-amd64-windows\jdk-21.0.5+11\bin\java.exe
+ - -jar
+ - C:\Users\Owner\.gradle\caches\modules-2\files-2.1\net.neoforged\mergetool\2.0.3\85c096b0155715275f84922d41462484c9a0285c\mergetool-2.0.3-fatjar.jar
+ - --client
+ - C:\Users\Owner\.gradle\caches\neoformruntime\intermediate_results\stripClient_6259bbbb7e18df9bfdb20364944fb0d6c4a25681_output.jar
+ - --server
+ - C:\Users\Owner\.gradle\caches\neoformruntime\intermediate_results\stripServer_57e5f4f0ec6233fd4360833c497fea0691c250bb_output.jar
+ - --ann
+ - 1.21.1
+ - --output
+ - ./output.jar
+ - --inject
+ - false
+--------------------------------------------------------------------------------
+

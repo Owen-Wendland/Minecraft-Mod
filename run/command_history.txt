@@ -1,0 +1,50 @@
+/gamerule blackFlashChance 10
+/gamerule blackFlashChance 100
+/gamerule blackFlashChance 1
+/gamerule blackFlashChance 100
+/summon wolf ~ ~ ~ {Owner:2zie,CustomName:"Betsy"}
+/gamerule blackFlashChance 10
+/gamerule blackFlashChance 100
+/gamerule blackFlashChance 1
+/time set midnight
+/gamerule blackFlashChance 100
+/gamerule blackFlashChance 1
+/debug reload
+/neoforge entity
+/config showfile bizzarecraft
+/gamerule blackFlashChance 100
+/gamerule blackFlashChance 10
+/gamerule blackFlashChance 100
+/gamerule blackFlashChance 1
+/gamerule blackFlashChance 100
+/gamerule blackFlashChance 25
+/gamerule blackFlashChance 100
+/gamerule blackFlashChance 25
+/gamerule blackFlashChance 50
+/gamerule blackFlashChance 25
+/gamerule blackFlashChance 100
+/gamerule blackFlashChance 25
+/gamerule blackFlashChance 10
+/gamerule blackFlashChance 100
+/gamerule blackFlashChance 25
+/summon wither
+/gamerule blackFlashChance 100
+/kill
+/gamerule blackFlashChance 100
+/kill
+/gamerule blackFlashChance 25
+/kill
+/gamerule blackFlashChance 100
+/kill
+/tag Dev list
+/kill
+/gamerule blackFlashChance 25
+/gamerule blackFlashChance 10
+/summon minecraft:wither
+/time set night
+/time set midnight
+/time set noon
+/time set midnight
+/time set noon
+/time set midnight
+/time set noon
