@@ -7,7 +7,7 @@ forgedatadev
 --assetIndex
 17
 --assetsDir
-C:\\Users\\Owner\\.gradle\\caches\\neoformruntime\\assets
+/home/owen/.gradle/caches/neoformruntime/assets
 --gameDir
 .
 --fml.fmlVersion
@@ -24,6 +24,6 @@ C:\\Users\\Owner\\.gradle\\caches\\neoformruntime\\assets
 bizzarecraft
 --all
 --output
-D:\\mcModding\\BizzareCraft\\src\\generated\\resources
+/home/owen/Documents/Minecraft-Mod/src/generated/resources
 --existing
-D:\\mcModding\\BizzareCraft\\src\\main\\resources
+/home/owen/Documents/Minecraft-Mod/src/main/resources

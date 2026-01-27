@@ -1,7 +1,3 @@
-/gamerule blackFlashChance 10
-/gamerule blackFlashChance 100
-/gamerule blackFlashChance 1
-/gamerule blackFlashChance 100
 /summon wolf ~ ~ ~ {Owner:2zie,CustomName:"Betsy"}
 /gamerule blackFlashChance 10
 /gamerule blackFlashChance 100
@@ -48,3 +44,7 @@
 /time set noon
 /time set midnight
 /time set noon
+/gamerule blackFlashChance
+/summon minecraft:armor_stand
+/gamerule blackFlashChance
+/summon minecraft:zombie

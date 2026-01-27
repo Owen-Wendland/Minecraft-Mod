@@ -28,13 +28,14 @@ public class ClientEvents {
 
     private static final Component HelloWorld = Component.translatable("Hello world!");
 
+    //runs every tick
     @SubscribeEvent
     public static void onClientTick(ClientTickEvent.Post event) {
         Minecraft minecraft = Minecraft.getInstance();
         BlackFlashTicking.tick();
 
         if (Keybinds.INSTANCE.menuKey.consumeClick() && minecraft.player != null) {
-            minecraft.player.sendSystemMessage(HelloWorld);
+            //minecraft.player.sendSystemMessage(HelloWorld);
             toggleBlackflash();
         }
     }
@@ -70,7 +71,7 @@ public class ClientEvents {
     }
 
     private static boolean shaderEnabled = false;
-
+    //turns the filter on and off
     public static void toggleBlackflash() {
         if (shaderEnabled) {
             disableBlackflash();
@@ -79,6 +80,7 @@ public class ClientEvents {
         }
         shaderEnabled = !shaderEnabled;
     }
+    //activates on hit from entity
     @SubscribeEvent
     public static void onLivingIncomingDamage(LivingDamageEvent.Pre event) {
         // Only run on server side
@@ -91,6 +93,7 @@ public class ClientEvents {
         // Attacking entity (projectiles, etc. map back to owner)
         var attacker = source.getEntity();  // nullable
 
+        //if they dont take damage refuse
         if (victim.isInvulnerableTo(source)) return;
 
         if (attacker instanceof ServerPlayer player) {
@@ -108,7 +111,6 @@ public class ClientEvents {
             chance = chance * valuef;
 
             if(random.nextFloat() < chance){
-                //ScreenFading.start();
                 BlackFlashTicking.start();
 
                 level.playSound(
@@ -121,6 +123,7 @@ public class ClientEvents {
                         /* volume */ 1.0F,
                         /* pitch  */ 1.0F
                 );
+                //on fourth hit do quintuple damage
                 if(value >= 4){
                     player.getPersistentData().putInt("black_flash_number", 1);
                     event.setNewDamage((rawDamage*4));
@@ -130,6 +133,7 @@ public class ClientEvents {
                     player.getPersistentData().putDouble("black_flash_mastery", mastery + 0.1);
                     return;
                 }
+                //do double damage for a crit
                 value++;
                 player.getPersistentData().putInt("black_flash_number", value);
                 event.setNewDamage((rawDamage*2));

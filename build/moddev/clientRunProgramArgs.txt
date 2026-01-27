@@ -9,7 +9,7 @@ forgeclientdev
 --assetIndex
 17
 --assetsDir
-C:\\Users\\Owner\\.gradle\\caches\\neoformruntime\\assets
+/home/owen/.gradle/caches/neoformruntime/assets
 --gameDir
 .
 --fml.fmlVersion

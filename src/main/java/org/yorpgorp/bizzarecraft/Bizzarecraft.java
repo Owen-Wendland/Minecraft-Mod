@@ -34,7 +34,6 @@ import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import org.slf4j.Logger;
-import org.yorpgorp.bizzarecraft.attatchments.ModAttachments;
 import org.yorpgorp.bizzarecraft.gamerules.BizzareGameRules;
 import org.yorpgorp.bizzarecraft.sounds.BizzareSounds;
 import org.yorpgorp.bizzarecraft.tags.ModTags;
